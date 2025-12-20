@@ -1,0 +1,15 @@
+html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VPN Gratuit - SSH & Payload</title>
+</head>
+<body>
+  <h1>Bienvenue sur mon site VPN</h1>
+  <p>Choisissez votre configuration :</p>
+  <ul>
+    <li><a href="ssh_payload.txt" download>SSH Payload</a></li>
+    <li><a href="ss_payload.txt" download>SS Payload</a></li>
+  </ul>
+</body>
+</html>
